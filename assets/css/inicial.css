@@ -59,6 +59,7 @@ section{padding:64px 0;}
 @keyframes trust-scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
 
 .blog-card{display:grid;gap:18px;max-width:900px;margin:0 auto;padding:18px;background:linear-gradient(155deg,var(--panel-2),var(--panel));border:1px solid var(--border);border-radius:var(--radius);transition:border-color .25s ease,transform .25s ease;}
+.blog-card+.blog-card{margin-top:20px;}
 .blog-card:hover{border-color:var(--border-strong);transform:translateY(-2px);}
 .blog-capa{position:relative;display:block;align-self:center;border-radius:12px;overflow:hidden;border:1px solid var(--border);}
 .blog-capa img{width:100%;height:auto;}
