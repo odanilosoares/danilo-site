@@ -1,7 +1,7 @@
 body{margin:0;
     background:var(--bg);
     color:var(--text);
-    font-family:"Inter",system-ui,sans-serif;
+    font-family:"Inter","Inter Fallback",system-ui,sans-serif;
     font-size:16px;
     line-height:1.55;
     -webkit-font-smoothing:antialiased;
@@ -53,11 +53,11 @@ section{padding:60px 0;}
 /* Mentoria: ajustes específicos da página */
 .faq-item.open .faq-a{max-height:340px;}
 .hero-note{margin:12px 0 0;font-size:13.5px;color:var(--text-muted);}
-.faq-group{margin:22px 0 4px;font-family:"Sora",system-ui,sans-serif;font-weight:700;font-size:15.5px;color:var(--blue-bright);}
+.faq-group{margin:22px 0 4px;font-family:"Sora","Sora Fallback",system-ui,sans-serif;font-weight:700;font-size:15.5px;color:var(--blue-bright);}
 .filtro-list a{color:var(--blue-bright);text-decoration:underline;text-underline-offset:2px;}
 .stats-grid{list-style:none;padding:0;margin:18px 0 22px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 12px;}
 .stats-grid li{padding:12px 12px;background:var(--panel);border:1px solid var(--border);border-radius:12px;}
-.stats-grid strong{display:block;font-family:"Sora",system-ui,sans-serif;font-weight:800;font-size:clamp(17px,4.6vw,21px);color:var(--blue-bright);line-height:1.2;}
+.stats-grid strong{display:block;font-family:"Sora","Sora Fallback",system-ui,sans-serif;font-weight:800;font-size:clamp(17px,4.6vw,21px);color:var(--blue-bright);line-height:1.2;}
 .stats-grid span{display:block;margin-top:3px;font-size:12.5px;color:var(--text-muted);line-height:1.35;}
 @media (min-width:1020px){
   .stats-grid{grid-template-columns:repeat(4,1fr);}

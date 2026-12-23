@@ -1,7 +1,7 @@
 body{margin:0;
     background:var(--bg);
     color:var(--text);
-    font-family:"Inter",system-ui,sans-serif;
+    font-family:"Inter","Inter Fallback",system-ui,sans-serif;
     font-size:16px;
     line-height:1.55;
     -webkit-font-smoothing:antialiased;
@@ -51,7 +51,7 @@ section{padding:60px 0;}
   .steps-grid{grid-template-columns:repeat(3,1fr);}
 }
 /* Natal: diferenças desta página */
-.hero-h2{font-family:"Sora",system-ui,sans-serif;font-size:clamp(18px,4.6vw,23px);font-weight:700;line-height:1.35;color:var(--text-strong);margin:0 0 14px;max-width:560px;}
+.hero-h2{font-family:"Sora","Sora Fallback",system-ui,sans-serif;font-size:clamp(18px,4.6vw,23px);font-weight:700;line-height:1.35;color:var(--text-strong);margin:0 0 14px;max-width:560px;}
 .hero-copy .hero-h2{margin-left:auto;margin-right:auto;}
 .dd-grid.single{max-width:640px;margin:0 auto;grid-template-columns:1fr;}
 @media (min-width:760px){

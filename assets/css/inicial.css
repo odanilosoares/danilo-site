@@ -1,7 +1,7 @@
 body{margin:0;
     background:var(--bg);
     color:var(--text);
-    font-family:"Inter",system-ui,sans-serif;
+    font-family:"Inter","Inter Fallback",system-ui,sans-serif;
     font-size:16px;
     line-height:1.55;
     -webkit-font-smoothing:antialiased;

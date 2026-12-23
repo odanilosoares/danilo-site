@@ -19,7 +19,7 @@
     --maxw:1180px;}
 *{box-sizing:border-box;}
 html{scroll-behavior:smooth;}
-h1,h2,h3,h4{font-family:"Sora",system-ui,sans-serif;
+h1,h2,h3,h4{font-family:"Sora","Sora Fallback",system-ui,sans-serif;
     margin:0;
     line-height:1.15;}
 p{margin:0;}
@@ -46,7 +46,7 @@ header{position:sticky;top:0;z-index:40;
     backdrop-filter:blur(10px);
     border-bottom:1px solid var(--border);}
 header .bar{display:flex;align-items:center;justify-content:space-between;padding:14px 0;}
-.brand{display:flex;align-items:center;gap:10px;font-family:"Sora";font-weight:700;font-size:16px;letter-spacing:.01em;}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Sora","Sora Fallback";font-weight:700;font-size:16px;letter-spacing:.01em;}
 .brand-dot{width:9px;height:9px;border-radius:50%;background:var(--blue-bright);box-shadow:0 0 12px 3px var(--glow);}
 .header-cta{font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:999px;
     border:1px solid var(--border-strong);color:var(--blue-soft);
@@ -77,7 +77,7 @@ header .bar{display:flex;align-items:center;justify-content:space-between;paddin
     padding:26px 0;}
 .trust-grid{display:grid;grid-template-columns:1fr;gap:18px;text-align:center;}
 .trust-item{padding:6px 10px;}
-.trust-item strong{display:block;font-family:"Sora";font-weight:800;font-size:clamp(18px,4.6vw,24px);color:var(--blue-bright);
+.trust-item strong{display:block;font-family:"Sora","Sora Fallback";font-weight:800;font-size:clamp(18px,4.6vw,24px);color:var(--blue-bright);
     letter-spacing:-0.01em;white-space:nowrap;}
 .trust-item span{display:block;margin-top:3px;font-size:12.5px;color:var(--text-muted);}
 .section-head .eyebrow{margin-bottom:12px;}
@@ -102,12 +102,12 @@ header .bar{display:flex;align-items:center;justify-content:space-between;paddin
 .service-icon svg{width:22px;height:22px;color:var(--blue-bright);}
 .service-card h3{font-size:18px;font-weight:800;color:var(--text-strong);margin-bottom:8px;}
 .service-card p{flex:1;font-size:14.5px;font-weight:500;color:var(--text-muted);margin-bottom:18px;}
-.service-card .tag{display:inline-block;font-family:"Sora";font-size:13px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;
+.service-card .tag{display:inline-block;font-family:"Sora","Sora Fallback";font-size:13px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;
     color:var(--blue-bright);background:rgba(47,107,255,.16);border:1px solid var(--border-strong);
     padding:5px 12px;border-radius:999px;margin-bottom:14px;}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
     width:100%;min-height:52px;padding:14px 20px;border-radius:12px;
-    font-family:"Sora",system-ui,sans-serif;font-weight:700;font-size:15px;line-height:1.25;text-align:center;
+    font-family:"Sora","Sora Fallback",system-ui,sans-serif;font-weight:700;font-size:15px;line-height:1.25;text-align:center;
     background:linear-gradient(92deg,var(--blue),var(--blue-end));
     color:#fff;border:none;cursor:pointer;
     box-shadow:0 12px 26px -10px rgba(47,107,255,.65);
@@ -149,7 +149,7 @@ header .bar{display:flex;align-items:center;justify-content:space-between;paddin
 .faq-list{max-width:760px;margin:0 auto;display:grid;gap:10px;}
 .faq-item{background:var(--panel);border:1px solid var(--border);border-radius:14px;overflow:hidden;}
 .faq-q{width:100%;text-align:left;background:none;border:none;color:var(--text);
-    font-family:"Sora";font-weight:600;font-size:15px;
+    font-family:"Sora","Sora Fallback";font-weight:600;font-size:15px;
     padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px;
     cursor:pointer;}
 .faq-q svg{width:18px;height:18px;flex:none;color:var(--blue-bright);transition:transform .25s ease;}
@@ -203,7 +203,7 @@ header .brand{color:var(--text);text-decoration:none;}
 .step-card{background:linear-gradient(155deg, var(--panel-2), var(--panel));
     border:1px solid var(--border);border-radius:var(--radius);
     padding:24px 22px;position:relative;}
-.step-num{font-family:"Sora";font-weight:800;font-size:14px;color:var(--blue-bright);
+.step-num{font-family:"Sora","Sora Fallback";font-weight:800;font-size:14px;color:var(--blue-bright);
     display:flex;align-items:center;justify-content:center;
     width:34px;height:34px;border-radius:10px;
     background:rgba(47,107,255,.14);border:1px solid var(--border-strong);
@@ -230,10 +230,10 @@ header .brand{color:var(--text);text-decoration:none;}
 .price-card.kit{border-color:var(--border-strong);}
 .price-card h3{font-size:18px;font-weight:800;color:var(--text-strong);margin-bottom:14px;}
 .price-tag{font-size:15px;color:var(--text-faint);margin-bottom:4px;line-height:1.4;}
-.price-from{display:block;font-family:"Inter";font-weight:600;font-size:15px;color:var(--blue-bright);margin-bottom:4px;letter-spacing:.01em;}
-.price-value{font-family:"Sora";font-weight:800;font-size:clamp(36px,7.3vw,46px);color:var(--blue-bright);}
+.price-from{display:block;font-family:"Inter","Inter Fallback";font-weight:600;font-size:15px;color:var(--blue-bright);margin-bottom:4px;letter-spacing:.01em;}
+.price-value{font-family:"Sora","Sora Fallback";font-weight:800;font-size:clamp(36px,7.3vw,46px);color:var(--blue-bright);}
 .price-note{font-size:14.5px;color:var(--text-faint);margin-top:10px;}
-.price-old{display:block;font-family:"Sora";font-weight:700;font-size:clamp(22px,4.5vw,29px);color:var(--blue-bright);text-decoration:line-through;text-decoration-color:#ff4d4d;text-decoration-thickness:2px;margin-bottom:6px;}
+.price-old{display:block;font-family:"Sora","Sora Fallback";font-weight:700;font-size:clamp(22px,4.5vw,29px);color:var(--blue-bright);text-decoration:line-through;text-decoration-color:#ff4d4d;text-decoration-thickness:2px;margin-bottom:6px;}
 .price-cta{text-align:center;margin-top:26px;color:var(--text-muted);font-size:14.5px;max-width:500px;margin-left:auto;margin-right:auto;}
 .price-cta a{color:var(--blue-bright);font-weight:600;}
 .addon-list{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:680px;margin:0 auto;}
