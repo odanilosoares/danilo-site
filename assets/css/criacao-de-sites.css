@@ -51,3 +51,4 @@ section{padding:64px 0;}
 /* Criação de sites: diferenças desta página */
 .services-grid{max-width:760px;margin:0 auto;}
 @media (min-width:1020px){.services-grid{grid-template-columns:repeat(2,1fr);}}
+@media (min-width:760px) and (max-width:1199px){header .bar{padding-left:22px;padding-right:22px;}}

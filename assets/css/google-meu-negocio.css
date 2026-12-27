@@ -57,3 +57,4 @@ section{padding:60px 0;}
   .hero-copy .hero-h2,.hero-copy .hero-sub{margin-left:0;margin-right:0;}
 }
 .faq-a-inner a{color:var(--blue-bright);text-decoration:underline;text-underline-offset:2px;}
+@media (min-width:760px) and (max-width:1199px){header .bar{padding-left:22px;padding-right:22px;}}
