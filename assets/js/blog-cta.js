@@ -45,6 +45,14 @@
       botao: "Ver as mensagens",
       link: "/blog/mensagens-para-atender-no-whatsapp"
     },
+    /* entra onde o Markdown tiver a linha [[cta:site]] */
+    site: {
+      selo: "CRIAÇÃO DE SITES",
+      titulo: "Um site para a sua empresa receber contato",
+      texto: "Landing page para divulgar uma oferta ou site institucional para apresentar a empresa inteira, feito por quem trabalha com anúncios todos os dias.",
+      botao: "Ver a criação de sites",
+      link: "/criacao-de-sites"
+    },
     fim: {
       titulo: "Próximo passo",
       texto: "Me chame no WhatsApp e conte o momento do seu negócio. Eu começo sempre pelo alinhamento do que é resultado.",

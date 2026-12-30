@@ -40,11 +40,66 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "Investimento | Blog do Danilo Soares",
-  "url": "https://www.odanilosoares.com.br/blog/categoria/investimento",
-  "inLanguage": "pt-BR",
-  "description": "Artigos de Danilo Soares sobre Investimento."
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "name": "Investimento | Blog do Danilo Soares",
+      "url": "https://www.odanilosoares.com.br/blog/categoria/investimento",
+      "inLanguage": "pt-BR",
+      "description": "Artigos de Danilo Soares sobre Investimento.",
+      "author": {
+        "@id": "https://www.odanilosoares.com.br/inicial#danilo"
+      },
+      "publisher": {
+        "@id": "https://www.odanilosoares.com.br/inicial#negocio"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.odanilosoares.com.br/inicial#negocio",
+      "name": "Danilo Soares — Gestor de Tráfego Pago",
+      "url": "https://www.odanilosoares.com.br/inicial",
+      "image": "https://www.odanilosoares.com.br/inicial/assets/img/hero-danilo-v3.jpg",
+      "telephone": "+55 19 99234-6860",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Vinhedo"
+        },
+        {
+          "@type": "City",
+          "name": "Valinhos"
+        },
+        {
+          "@type": "City",
+          "name": "Louveira"
+        },
+        {
+          "@type": "Country",
+          "name": "Brasil"
+        }
+      ],
+      "founder": {
+        "@id": "https://www.odanilosoares.com.br/inicial#danilo"
+      },
+      "sameAs": [
+        "https://www.instagram.com/odanilo.soares"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.odanilosoares.com.br/inicial#danilo",
+      "name": "Danilo Soares",
+      "jobTitle": "Gestor de tráfego pago",
+      "url": "https://www.odanilosoares.com.br/inicial",
+      "sameAs": [
+        "https://www.instagram.com/odanilo.soares"
+      ],
+      "worksFor": {
+        "@id": "https://www.odanilosoares.com.br/inicial#negocio"
+      }
+    }
+  ]
 }
 </script>
 <link rel="stylesheet" href="/assets/css/menu.css">
@@ -93,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <form class="busca" action="/blog" method="get" role="search"><input type="search" name="q" id="busca" placeholder="Buscar no blog" aria-label="Buscar no blog"><button type="submit">Buscar</button></form>
     <nav class="filtro" aria-label="Categorias"><a class="tag tag-filtro" style="--tag:#33405f" href="/blog">Todos</a><a class="tag tag-filtro" style="--tag:#1a7f37" href="/blog/categoria/negocio-local">Negócio local</a><a class="tag tag-filtro ativa" style="--tag:#b0165f" href="/blog/categoria/investimento">Investimento</a></nav>
 <div data-grupo><h2 class="grupo">Artigos</h2><div class="post-list">
-<article class="post-card" data-slug="quanto-investir-em-anuncios-vinhedo"><div class="capa"><a href="/blog/quanto-investir-em-anuncios-vinhedo" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/quanto-investir-em-anuncios-vinhedo.jpg" alt="Capa do artigo sobre quanto investir em anúncios no Instagram em Vinhedo e região" width="1200" height="630" loading="lazy"></a></div><a class="tag" style="--tag:#b0165f" href="/blog/categoria/investimento">Investimento</a><h3><a href="/blog/quanto-investir-em-anuncios-vinhedo">Quanto investir em anúncios no Instagram em Vinhedo e região: R$ 20 por dia funciona?</a></h3><p>Quanto investir em anúncios no Instagram para negócio local em Vinhedo e região: do mínimo da plataforma ao valor que indico, com um caso real.</p><time datetime="2026-12-13">13 de dezembro de 2026</time></article>
+<article class="post-card" data-slug="quanto-investir-em-anuncios-vinhedo"><div class="capa"><a href="/blog/quanto-investir-em-anuncios-vinhedo" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/quanto-investir-em-anuncios-vinhedo.jpg" alt="Capa do artigo sobre quanto investir em anúncios no Instagram em Vinhedo e região" width="1200" height="630" fetchpriority="high"></a></div><a class="tag" style="--tag:#b0165f" href="/blog/categoria/investimento">Investimento</a><h3><a href="/blog/quanto-investir-em-anuncios-vinhedo">Quanto investir em anúncios no Instagram em Vinhedo e região: R$ 20 por dia funciona?</a></h3><p>Quanto investir em anúncios no Instagram para negócio local em Vinhedo e região: do mínimo da plataforma ao valor que indico, com um caso real.</p><time datetime="2026-12-13">13 de dezembro de 2026</time></article>
 </div></div>
     <p id="sem-resultado" hidden>Nenhum artigo encontrado nesta categoria.</p>
   </section>
